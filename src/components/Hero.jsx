@@ -145,7 +145,7 @@ const Hero = () => {
                 className="flex items-center gap-3 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
               >
                 <FiMail className="text-indigo-600 dark:text-indigo-400 flex-shrink-0" />
-                <span>Gamanuel.joissaint@uniq.edu</span>
+                <span>gamanuel.joissaint@uniq.edu</span>
               </a>
               <a
                 href="tel:+50940251126"

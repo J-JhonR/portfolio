@@ -11,7 +11,7 @@ import {
 } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 
-const EMAIL_ADDRESS = 'Gamanuel.joissaint@uniq.edu';
+const EMAIL_ADDRESS = 'gamanuel.joissaint@uniq.edu';
 const WHATSAPP_LINK = 'https://wa.me/50940251126';
 
 const Contact = () => {
